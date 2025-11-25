@@ -1,0 +1,14 @@
+livekit-agents
+livekit
+google-genai
+langchain-community
+langchain-core
+langchain-google-genai
+google-ai-generativelanguage
+chromadb
+sentence-transformers
+python-dotenv
+numpy
+transformers
+faiss-cpu
+PyJWT
